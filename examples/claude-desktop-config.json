@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "claude-memory": {
+      "command": "claude-memory-mcp",
+      "args": [],
+      "env": {}
+    }
+  }
+}
