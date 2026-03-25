@@ -1,5 +1,7 @@
 # Claude Memory Manager
 
+<!-- mcp-name: io.github.NyxToolsDev/claude-memory-manager -->
+
 **Cross-session memory for Claude Code** — never lose context between sessions.
 
 Claude Memory Manager automatically captures architectural decisions, code changes, bug fixes, and configuration choices from your Claude Code sessions, then intelligently retrieves relevant context when you start new sessions.
