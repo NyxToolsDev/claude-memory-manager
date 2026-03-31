@@ -6,4 +6,4 @@ for new sessions.
 """
 
 __version__ = "0.1.0"
-__author__ = "LEW Enterprises LLC"
+__author__ = "NyxTools"

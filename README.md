@@ -297,4 +297,4 @@ ruff check src/ tests/
 
 ## License
 
-MIT License. Copyright (c) 2026 NyxTools · LEW Enterprises LLC.
+MIT License. Copyright (c) 2026 NyxTools.
